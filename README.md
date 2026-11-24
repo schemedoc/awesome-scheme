@@ -55,6 +55,7 @@
 * [Goldfish](https://github.com/MoganLab/goldfish): R7RS, based on S7 Scheme, full Windows support, Python-like versatile standard library, Go-style CSP concurrency model.
 * [**Racket**](https://racket-lang.org/): R6RS, beginner friendly, full Windows support, optional
   typing, essentially a superset of scheme,  tons of libraries,  moving/moved to a Chez Scheme backend.
+* [JazzScheme](https://github.com/jazzscheme/jazz): R6RS, extends Gambit with better macro, module system, OOP, a build system.
 
 ### Compiling to C
 
