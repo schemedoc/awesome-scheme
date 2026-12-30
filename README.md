@@ -9,7 +9,6 @@
 
 ## Contents
 
-- [Events (2021)](#events-2021)
 - [Advocacy](#advocacy)
 - [Standards](#standards)
 - [Implementations](#implementations)
